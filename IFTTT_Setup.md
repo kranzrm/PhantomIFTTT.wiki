@@ -15,7 +15,7 @@
 
 3. You should now see this on the [Maker Channel](https://ifttt.com/maker)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/ifttt_make_channel_connected.png" width="400">
+   <img src="images/ifttt_make_channel_connected.png" width="400">
 
 4. The alpha-numeric code under "Your key is:" should be entered under API Key in the [Asset Setup](Asset_Setup)
 
