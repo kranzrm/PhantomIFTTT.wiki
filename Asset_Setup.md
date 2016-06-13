@@ -7,6 +7,7 @@ Select the following
 
 | Field           | Value                 |
 |-----------------|-----------------------|
+| Asset Name      | (Any Value)           |
 | Product Vendor  | IFTTT                 |
 | Product Name    | IFTTT - Maker Channel |
 
@@ -15,6 +16,16 @@ Select the following
 
 Click **ASSET SETTINGS**
 
-Paste the API Key you received from the [Maker Channel](https://ifttt.com/maker)
+Paste the API Key you received from the [Maker Channel](https://ifttt.com/maker) into the field
 
 <img src="images/ifttt_asset_settings.png" width="500">
+
+Click **SAVE**
+
+Click **TEST CONNECTIVITY**
+
+<img src="images/ifttt_asset_test_connectivity.png" width="500">
+
+
+Click **CLOSE**
+
