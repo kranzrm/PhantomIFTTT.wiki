@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Phantom IFTTT Documentation** ▸ **Asset Setup**
 
 ## Phantom IFTTT App - Asset Setup
-![IFTTT Asset Setup Screenshot](images/ifttt_asset_setup.png =250x)
+Once the App is installed, select **Administration** ▸ **Assets** ▸ **+ Asset**  
 
 <img src="images/ifttt_asset_setup.png" width="500">
 
