@@ -18,7 +18,7 @@ Click **ASSET SETTINGS**
 
 Paste the API Key you received from the [Maker Channel](https://ifttt.com/maker) into the **Maker Channel API Key** field
 
-*(See the [IFTTT Setup](IFTTT_Setup) to obtain an API Key)*
+*(See the [IFTTT Setup](IFTTT Setup) to obtain an API Key)*
 
 <img src="images/ifttt_asset_settings.png" width="500">
 

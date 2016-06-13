@@ -17,7 +17,7 @@
 
    <img src="images/ifttt_make_channel_connected.png" width="400">
 
-4. The alpha-numeric code under **Your key is:** should be entered in the **Maker Channel API Key** in the [Asset Setup](Asset_Setup)
+4. The alpha-numeric code under **Your key is:** should be entered in the **Maker Channel API Key** in the [Asset Setup](Asset Setup)
 
 
 
