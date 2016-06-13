@@ -15,4 +15,6 @@ Select the following
 
 Click **ASSET SETTINGS**
 
+Paste the API Key you received from the [Maker Channel](https://ifttt.com/maker)
+
 <img src="images/ifttt_asset_settings.png" width="500">
