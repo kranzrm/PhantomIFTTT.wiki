@@ -3,7 +3,7 @@
 ## Phantom IFTTT App - Asset Setup
 Once the App is installed, select **Administration** ▸ **Assets** ▸ **+ Asset**  
 
-Select the following
+Enter the following settings:
 
 | Field           | Value                 |
 |-----------------|-----------------------|
