@@ -4,14 +4,14 @@
 ## Phantom IFTTT App - IFTTT Account Setup
 
 
-<img src="images/ifttt_logo.png" width="200">
+...<img src="images/ifttt_logo.png" width="200">
 
 
 1. Navigate to the [IFTTT Sign Up Page](https://ifttt.com/join) and create an account.
 
 2. Once Logged in, Navingate to the  [Maker Channel](https://ifttt.com/maker) and click **Connect**
 
-<img src="images/ifttt_make_channel.png" width="400">
+...<img src="images/ifttt_make_channel.png" width="400">
 
 
 
