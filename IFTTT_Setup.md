@@ -4,33 +4,21 @@
 ## Phantom IFTTT App - IFTTT Account Setup
 
 
-...<img src="images/ifttt_logo.png" width="200">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/ifttt_logo.png" width="200">
 
 
 1. Navigate to the [IFTTT Sign Up Page](https://ifttt.com/join) and create an account.
 
 2. Once Logged in, Navingate to the  [Maker Channel](https://ifttt.com/maker) and click **Connect**
 
-...<img src="images/ifttt_make_channel.png" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/ifttt_make_channel.png" width="400">
+
+3. You should now see this on the [Maker Channel](https://ifttt.com/maker)
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/ifttt_make_channel_connected.png" width="400">
 
 
 
 
-
-
-
-Click **ASSET SETTINGS**
-
-Paste the API Key you received from the []() into the field
-
-<img src="images/ifttt_asset_settings.png" width="500">
-
-Click **SAVE**
-
-Click **TEST CONNECTIVITY**
-
-<img src="images/ifttt_asset_test_connectivity.png" width="500">
-
-
-Click **CLOSE**
 

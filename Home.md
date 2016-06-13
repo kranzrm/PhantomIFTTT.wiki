@@ -2,5 +2,6 @@
 
 ### Setup
 
-[IFTTT Settup](IFTTT_Setup) - IFTTT / Maker Channel Setup
-[Asset Settup](Asset_Setup) - Phantom Asset Setup Instructions
+1. [IFTTT Settup](IFTTT_Setup) - IFTTT / Maker Channel Setup
+
+2. [Asset Settup](Asset_Setup) - Phantom Asset Setup Instructions
