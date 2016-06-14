@@ -23,7 +23,7 @@
 
    <img src="images/ifttt_sms_channel_connected.png" width="400">
 
-5. Navigate to [this](https://ifttt.com/recipes/428641-phantom-cyber-sms-alert) published recipe or click **add** on the below embedded link:
+5. Navigate to [this](https://ifttt.com/recipes/428641-phantom-cyber-sms-alert) published recipe or click on the below image:
 
    <a href="https://ifttt.com/view_embed_recipe/428641-phantom-cyber-sms-alert" target = "_blank" class="embed_recipe embed_recipe-l_25" id= "embed_recipe-428641"><img src='images/ifttt_sms_recipe_embedded.png' alt="IFTTT Recipe: Phantom Cyber - SMS Alert connects maker to sms" width="370px" style="max-width:100%"/></a>
 

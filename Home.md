@@ -9,3 +9,5 @@
 
 2. [Asset Settup](Asset Setup) - Phantom Asset Setup Instructions
 
+2. [SMS Channel Settup](SMS Channel Setup) - IFTTT SMS Channel Setup
+
