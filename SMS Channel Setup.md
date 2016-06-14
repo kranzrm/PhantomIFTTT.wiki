@@ -27,4 +27,10 @@
 
    <a href="https://ifttt.com/view_embed_recipe/428641-phantom-cyber-sms-alert" target = "_blank" class="embed_recipe embed_recipe-l_25" id= "embed_recipe-428641"><img src='images/ifttt_sms_recipe_embedded.png' alt="IFTTT Recipe: Phantom Cyber - SMS Alert connects maker to sms" width="370px" style="max-width:100%"/></a>
 
+6. Enter **send\_sms\_message** into the blank box:
 
+   <img src="images/ifttt_sms_recipe_setup.png" width="400">
+
+7. Click **Add**
+
+8. That's it!  You should now be able to recieve sms messages from the **send message** action in Phantom.
