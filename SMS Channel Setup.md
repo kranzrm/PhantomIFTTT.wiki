@@ -1,7 +1,7 @@
 
 > [Wiki](Home) ▸ **Phantom IFTTT Documentation** ▸ **SMS Channel Setup**
 
-## Phantom IFTTT App - IFTTT Account Setup
+## Phantom IFTTT App - SMS Channel Setup
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/sms_channel_logo.png" width="200">
@@ -13,15 +13,15 @@
 
 2. Enter your Mobile # and click **Send PIN**
 
-   <img src="images/ifttt_sms_enter_phone.png" width="400">
+   <img src="images/ifttt_sms_channel_enter_phone.png" width="400">
 
 3. You should receive an SMS conaining a pin code. Enter it and click **Connect**
 
-   <img src="images/ifttt_sms_enter_pin.png" width="400">
+   <img src="images/ifttt_sms_channel_enter_pin.png" width="400">
 
 4. You should now be connected, and can create recipes with this service
 
-   <img src="images/ifttt_sms_connected.png" width="400">
+   <img src="images/ifttt_sms_channel_connected.png" width="400">
 
 5. Navigate to [this](https://ifttt.com/recipes/428641-phantom-cyber-sms-alert) published recipe or click **add** on the below embedded link:
 
