@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Phantom IFTTT Reference**
 
-<img src="images/ifttt-phantom.png" width="400">
+<img src="wiki/images/ifttt-phantom.png" width="400">
 
 
 ### Setup
