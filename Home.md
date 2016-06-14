@@ -1,5 +1,8 @@
 > [Wiki](Home) ▸ **Phantom IFTTT Reference**
 
+<img src="images/ifttt_logo.png" width="400">
+
+
 ### Setup
 
 1. [IFTTT/Maker Channel Settup](IFTTT Setup) - IFTTT / Maker Channel Setup
