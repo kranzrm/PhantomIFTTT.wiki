@@ -25,6 +25,6 @@
 
 5. Navigate to [this](https://ifttt.com/recipes/428641-phantom-cyber-sms-alert) published recipe or click **add** on the below embedded link:
 
-   <a href="https://ifttt.com/view_embed_recipe/428641-phantom-cyber-sms-alert" target = "_blank" class="embed_recipe embed_recipe-l_25" id= "embed_recipe-428641"><img src= 'https://ifttt.com/recipe_embed_img/428641' alt="IFTTT Recipe: Phantom Cyber - SMS Alert connects maker to sms" width="370px" style="max-width:100%"/></a><script async type="text/javascript" src= "//ifttt.com/assets/embed_recipe.js"></script>
+   <a href="https://ifttt.com/view_embed_recipe/428641-phantom-cyber-sms-alert" target = "_blank" class="embed_recipe embed_recipe-l_25" id= "embed_recipe-428641"><img src='ifttt_sms_recipe_embedded.png' alt="IFTTT Recipe: Phantom Cyber - SMS Alert connects maker to sms" width="370px" style="max-width:100%"/></a>
 
 
